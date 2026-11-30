@@ -100,7 +100,9 @@ func (s *MemoryStore) PopRandomMany(prefix string, count int64) ([]*Entry, error
 	now := time.Now().UnixMilli()
 	remaining := int(count)
 	entries := make([]*Entry, 0, remaining)
-	shardOrder := rand.Perm(len(s.shards)) // #nosec G404 -- Randomizes shard traversal for sampling, not secrets or security tokens.
+	shardOrder := rand.Perm(
+		len(s.shards),
+	) // #nosec G404 -- Randomizes shard traversal for sampling, not secrets or security tokens.
 
 	for _, shardIndex := range shardOrder {
 		if remaining <= 0 {
@@ -244,7 +246,9 @@ func (s *MemoryStore) ClaimRandomMany(opts *ClaimManyOptions) ([]*EntryClaim, er
 
 	now := time.Now().UnixMilli()
 	claims := make([]*EntryClaim, 0, remaining)
-	shardOrder := rand.Perm(len(s.shards)) // #nosec G404 -- Randomizes shard traversal for sampling, not secrets or security tokens.
+	shardOrder := rand.Perm(
+		len(s.shards),
+	) // #nosec G404 -- Randomizes shard traversal for sampling, not secrets or security tokens.
 
 	for _, shardIndex := range shardOrder {
 		if remaining <= 0 {
