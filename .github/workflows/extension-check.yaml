@@ -25,8 +25,8 @@ permissions:
 # Environment variables (constants for configuration).
 env:
   # Tool versions. Go comes from the go directive in go.mod.
-  GOLANGCI_LINT_VERSION: "v2.15.0"
-  XK6_VERSION: "v1.5.1"
+  GOLANGCI_LINT_VERSION: "v2.16.0"
+  XK6_VERSION: "v1.5.3"
 
   # Test configuration.
   TEST_TIMEOUT: "600s"

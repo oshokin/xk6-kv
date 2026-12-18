@@ -451,7 +451,7 @@ xk6 build --with github.com/oshokin/xk6-kv@v1.4.31
 ./k6 version
 ```
 
-> **Requirements**: Go 1.26.11 or higher.
+> **Requirements**: Go 1.26.12 or higher.
 
 ## Compatibility
 
